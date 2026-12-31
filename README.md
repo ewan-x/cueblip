@@ -1,8 +1,14 @@
-# CueBlip — 让 AI 主动发现你的问题并提醒
+# CueBlip
 
-> **开发预览 · `v0.2-preview`**：本版通过静态复核，但尚未实测或验证原生加载，不代表任何客户端已获支持。欢迎用合成场景试用并反馈。
+CueBlip is a skill that notices missing information, unresolved decisions, or blockers that could change your next step. It stays quiet when the context already covers what matters.
 
-CueBlip 是一款 AI 主动洞察与提醒 Skill，帮你发现容易漏掉、却会改变下一步的事。它把不同的洞察和提醒放在一起、随新的 AI 实践更新；这版在你要把任务交给另一个 AI 时，只补漏掉的关键目标或限制，已经说清楚就不打扰。
+## What’s new in v0.2-preview
+
+When you’re about to hand work off to another AI, CueBlip suggests one sentence you can copy if the handoff leaves out a key goal or constraint. It skips the suggestion if the handoff already covers it or if something more urgent needs attention.
+
+Inspired by [Lauren Tan’s pstack](https://github.com/cursor/plugins/tree/main/pstack) and [community skills inspired by xQc](https://github.com/lucifertrj/xqcstack).
+
+> **Development preview.** This version passed static review, but current client behavior and native loading have not been tested. No client is officially supported. Please share only synthetic examples in [Issues](https://github.com/ewan-x/cueblip/issues).
 
 ### 功能例子
 
