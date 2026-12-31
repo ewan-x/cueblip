@@ -1,3 +1,5 @@
-## 2. 安装与撤销指南草案（拟公开，填完逐端证据后才提供操作步骤）
+# Installation and removal
 
-**开发预览 `v0.2-preview` 暂无经验证的安装或撤销步骤。** Claude Code、Orca 和 Codex 均未验证本版原生接入。不要猜安装目录、运行未核验脚本或把预览写入日常配置；若在获准的非敏感对话中手贴试用，请在反馈里注明，不计原生安装。Codex 仅收实验反馈，不随附适配。
+**`v0.2-preview` has no verified installation or removal steps.** Native integration is unverified for Claude Code, Orca, and Codex.
+
+Do not guess installation paths, run unverified scripts, or add this preview to your everyday configuration. If you paste it manually into an authorized, non-sensitive test chat, mark your feedback as manual paste. That is not native installation. Codex is for experimental feedback only. No adapter is included.

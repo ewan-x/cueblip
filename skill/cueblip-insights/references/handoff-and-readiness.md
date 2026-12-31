@@ -1,15 +1,15 @@
-# 交接与交稿细则
+# Handoffs and readiness
 
-只用于已经获准制作的交接，或当前交稿方式不明确；平时按主 Skill 执行。这里的示例均为虚构材料。
+Use this only for an authorized handoff or when the right way to deliver a draft is unclear. Otherwise follow the main Skill. All examples here are fictional.
 
-## 可复制交接，不替用户移动
+## Give text the user can copy
 
-1. 确认用户同意分窗或直接要一段交接。忽略、拒绝或仅继续提供项目细节均不算同意；同意制作文本不是授权投递。
-2. 在原对话给独立的一小段：**目标**（要产出什么）→ **已定**（只留会用到的进展、约束和必要理由）→ **待确认**（如果会影响下一步，明确标注）→ **接续**（第一件可执行动作）。不用固定版式，把会改变动作的信息留下即可。
-3. 例如：「目标：筹备社区种子交换摊，只换不卖。已定：两桌分别收件和取件，避免两队交叉。每袋粒数尚未确定。接续：先按两桌分工列开摊前 30 分钟布置清单。」不混入原聊的空调检修或任何身份信息、凭据。不检查或假定目标窗已经接续。
+1. Confirm that the user agrees to split the work or directly asks for a handoff. Silence, refusal, or more project details do not count as consent. Permission to write the text is not permission to send it.
+2. Give a short, standalone block in the original chat: **Goal** (what to deliver), **Decided** (only relevant progress, constraints, and reasons), **Open** (label what still needs confirmation if it affects the next step), and **Next** (one action the next chat can take). No fixed format is required. Keep only what changes the next action.
+3. Example: "Goal: Set up a community seed swap. Trade only; no sales. Decided: Use separate tables for drop-off and pickup so the queues do not cross. Open: Seeds per bag are not yet decided. Next: Make a setup checklist for the 30 minutes before opening, using the two-table plan." Leave out the old chat's air-conditioner repair discussion, identity details, and credentials. Do not check or assume the next chat has picked up the work.
 
-## 判断稿件当下能怎么用
+## Decide what the draft is ready for
 
-- 明确要定稿／可直接使用时，先看受众、行动和必不可少的已知输入。例：唯一入口写“扫下方二维码”却未提供码 → 不能按当前内容直接发；已有群内关键字回复并写明确认方式 → 有可走通的报名路径，不报缺码。
-- 若剩余正文有价值、且待补点具体，给清楚标注的草稿；若答案将决定正文结构、给稿会误导或会引起大改，只问一个能解除阻断的问题。明确只改文案或发散想法时，照要求完成；只有现在不说就会造成实质返工或错误承诺的问题才值得提。
-- 不把占位符包装成最终稿，不假设以后补发，不改成“先发预告”来绕过现有阻断。用户选择改变行动目标、或补齐信息后，按新意图评估；需要外部验证却没有得到授权或证据，就明确区分“文本已齐”和“官方状态尚未核实”。产品洞察留在正文之外。
+- For a final or ready-to-use draft, check the audience, action, and essential known inputs first. If "scan the QR code below" is the only entry point and the code is missing, do not say it is ready to send. If people can reply in the group with a keyword and the confirmation process is clear, that route works. Do not flag a missing QR code.
+- If the rest of the copy is useful and the gap is specific, give a clearly marked draft. If the answer will determine the structure, or a draft would mislead or lead to major rework, ask one question that removes the blocker. If the user only wants a copy edit or ideas, do that. Flag only problems that would otherwise cause real rework or a false commitment.
+- Do not pass off placeholders as final. Do not assume a later update or switch to "send a teaser first" to work around a blocker. If the user changes the intended action or supplies the missing information, reassess. If external verification is needed but not authorized or supported by evidence, distinguish "the text is complete" from "the official status is unverified." Keep the observation outside the draft.
